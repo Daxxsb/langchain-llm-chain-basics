@@ -1,34 +1,68 @@
-# LangChain LLM Chain Basics
+# 🤖 LLM Chain Tutorial – LangChain + OpenAI
 
-## Overview
-This repository contains the implementation of the LangChain LLM Chain Quickstart tutorial using OpenAI.
+## 📌 Descripción
 
-## Architecture
-User Input → PromptTemplate → ChatOpenAI (GPT-4.1) → Response
+Este repositorio contiene la implementación básica de una LLM utilizando LangChain y OpenAI.
 
-## Tech Stack
-- Python
-- LangChain
-- OpenAI
-- Jupyter Notebook
+El objetivo del laboratorio es comprender:
 
-## Installation
-1. Clone repository
-2. Create virtual environment
-3. Install requirements
-4. Add .env file
-5. Run notebook
+- Cómo interactuar con modelos fundacionales
+- Cómo estructurar prompts dinámicos
+- Cómo utilizar LLMChain
+- Cómo controlar el comportamiento del modelo mediante temperatura
 
-## Environment Variables
-OPENAI_API_KEY=your_key_here
+---
 
-## Running the Project
-Open notebooks/llm_chain_tutorial.ipynb and run all cells.
+## 🧠 Conceptos Implementados
 
-## Example Output
-(Add screenshot)
+- Large Language Models (LLMs)
+- Prompt Engineering
+- PromptTemplate
+- LLMChain
+- Control de temperatura
+- Ejecución de cadenas
 
-## Lessons Learned
-- Understanding LLM invocation
-- Prompt engineering basics
-- Chain abstraction in LangChain
+---
+
+## ⚙️ Requisitos
+
+Python 3.10+
+
+Instalar dependencias:
+
+pip install langchain langchain-openai python-dotenv
+
+---
+
+## 🔐 Variables de entorno
+
+Crear un archivo `.env`:
+
+OPENAI_API_KEY=tu_api_key
+
+---
+
+## 🚀 Ejecución
+
+Abrir el notebook:
+
+llm_chain_tutorial.ipynb
+
+Ejecutar las celdas en orden.
+
+---
+
+## 📊 Resultados
+
+Se demuestra:
+
+- Cómo parametrizar prompts
+- Cómo encapsular lógica con LLMChain
+- Cómo controlar determinismo y creatividad
+- Cómo estructurar interacciones con modelos LLM
+
+---
+
+## 🎓 Conclusión
+
+Este laboratorio permite comprender la base de arquitecturas basadas en LLM antes de avanzar hacia sistemas más complejos como RAG.
